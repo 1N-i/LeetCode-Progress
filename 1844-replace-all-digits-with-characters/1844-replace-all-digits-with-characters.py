@@ -6,10 +6,11 @@ class Solution(object):
         ans = ""
         for i in range(len(s)):
             if s[i] in self.alphabet:
-                ans += s[i]
+                to_add = s[i]
             else:
-                ans += self.shift(s[i-1], int(s[i]))
-
+                to_add = self.shift(s[i-1], int(s[i]))
+            ans += to_add
+                
         return ans
         
     def shift(self, c, x):
