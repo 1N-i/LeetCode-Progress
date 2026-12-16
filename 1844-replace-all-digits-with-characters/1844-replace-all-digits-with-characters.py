@@ -8,8 +8,8 @@ class Solution(object):
             if s[i] in self.alphabet:
                 ans += s[i]
             else:
-                to_add = self.shift(s[i-1], int(s[i]))
-                ans += to_add
+                ans += self.shift(s[i-1], int(s[i]))
+
         return ans
         
     def shift(self, c, x):
