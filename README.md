@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3760-maximum-substrings-with-distinct-start](https://github.com/1N-i/LeetCode-Progress/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/1N-i/LeetCode-Progress/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/1N-i/LeetCode-Progress/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/1N-i/LeetCode-Progress/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/1N-i/LeetCode-Progress/tree/master/3941-password-strength) |
 ## Divide and Conquer
 |  |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/1N-i/LeetCode-Progress/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/1N-i/LeetCode-Progress/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/1N-i/LeetCode-Progress/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/1N-i/LeetCode-Progress/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/1N-i/LeetCode-Progress/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
@@ -533,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/1N-i/LeetCode-Progress/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/1N-i/LeetCode-Progress/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/1N-i/LeetCode-Progress/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/1N-i/LeetCode-Progress/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
